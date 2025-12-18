@@ -7,13 +7,13 @@
 
 - 👯 I’m looking to collaborate on **MERN, React, Node and Next.js projects**
 
-- 👨‍💻 All of my projects are available at https://hamza-malik.com 
+- 👨‍💻 All of my projects are available at [https://hamza-malik.com ](https://hamza-malik.vercel.app/)
 
 - 💬 Ask me about **React, Node, Next.js**
 
 - 📫 How to reach me **hamzamalikm003@gmail.com**
 
-- 📄 Know about my experiences https://hamza-malik.com 
+- 📄 Know about my experiences [https://hamza-malik.com ](https://hamza-malik.vercel.app/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
